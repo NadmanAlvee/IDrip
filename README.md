@@ -1,4 +1,4 @@
-# Filename ID Extractor
+# IDRip - Filename ID Extractor
 
 A small, frontend-only page that extracts the part between the first and second underscores in dropped file names. It reads only each file's name; file contents are never opened or uploaded.
 
